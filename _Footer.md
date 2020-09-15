@@ -1,0 +1,1 @@
+![](https://resilientdb.com/img/logo_slogan.png)
