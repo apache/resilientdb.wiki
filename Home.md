@@ -5,21 +5,21 @@ This page will guide you through ResilientDB. This document is the one-stop loca
 For more information visit us at <a href='https://resilientdb.com/'>resilientdb.com</a>
 
 ### Contents
-* [Set up your Environment](https://github.com/p-shubham/resilientdb/wiki#set-up-your-environment)
+* [Set up your Environment](https://github.com/resilientdb/resilientdb/wiki#set-up-your-environment)
 * Modules
-  * [Configuration Parameters](https://github.com/p-shubham/resilientdb/wiki/Configuration-Parameters)
-  * [Key Exchange](https://github.com/p-shubham/resilientdb/wiki/Key-Exchange)
-  * [Message Types](https://github.com/p-shubham/resilientdb/wiki/Message-Types)
-  * [Client Queries (Requests)](https://github.com/p-shubham/resilientdb/wiki/Client-Queries)
-  * [Multi-Threaded Deep Pipelines](https://github.com/p-shubham/resilientdb/wiki/Multi-Threaded-Deep-Pipelines)
-  * [Input/Output Threads](https://github.com/p-shubham/resilientdb/wiki/I-O-Threads)
-  * [Message Queues](https://github.com/p-shubham/resilientdb/wiki/Message-Queues)
-  * [Transaction Managers](https://github.com/p-shubham/resilientdb/wiki/Transaction-Managers)
-  * [Process Thread Queues](https://github.com/p-shubham/resilientdb/wiki/Process-Thread-Queues)
-  * [Batch Threads](https://github.com/p-shubham/resilientdb/wiki/Batch-Threads)
-  * [Worker Thread](https://github.com/p-shubham/resilientdb/wiki/Worker-Thread)
-  * [Execute Thread](https://github.com/p-shubham/resilientdb/wiki/Execute-Thread)
-  * [Checkpoint Thread](https://github.com/p-shubham/resilientdb/wiki/Checkpoint-Thread)
+  * [Configuration Parameters](https://github.com/resilientdb/resilientdb/wiki/Configuration-Parameters)
+  * [Key Exchange](https://github.com/resilientdb/resilientdb/wiki/Key-Exchange)
+  * [Message Types](https://github.com/resilientdb/resilientdb/wiki/Message-Types)
+  * [Client Queries (Requests)](https://github.com/resilientdb/resilientdb/wiki/Client-Queries)
+  * [Multi-Threaded Deep Pipelines](https://github.com/resilientdb/resilientdb/wiki/Multi-Threaded-Deep-Pipelines)
+  * [Input/Output Threads](https://github.com/resilientdb/resilientdb/wiki/I-O-Threads)
+  * [Message Queues](https://github.com/resilientdb/resilientdb/wiki/Message-Queues)
+  * [Transaction Managers](https://github.com/resilientdb/resilientdb/wiki/Transaction-Managers)
+  * [Process Thread Queues](https://github.com/resilientdb/resilientdb/wiki/Process-Thread-Queues)
+  * [Batch Threads](https://github.com/resilientdb/resilientdb/wiki/Batch-Threads)
+  * [Worker Thread](https://github.com/resilientdb/resilientdb/wiki/Worker-Thread)
+  * [Execute Thread](https://github.com/resilientdb/resilientdb/wiki/Execute-Thread)
+  * [Checkpoint Thread](https://github.com/resilientdb/resilientdb/wiki/Checkpoint-Thread)
 * About us
 
 ***
@@ -30,6 +30,6 @@ For more information visit us at <a href='https://resilientdb.com/'>resilientdb.
 * In the `~/path-to-resilientDB` run `make` on the terminal to compile. Post compilation, <b>rundb</b> and <b>runcl</b> executables are available. 
 * Here, <b>rundb</b> is used to initialize the backup replicas and the <b>runcl</b> executable is used to initialize the clients.
 
-For first time users, we recommend trying ResilientDB with Docker containers. To run ResilientDB with Docker, the following dependencies must be installed:
+For first-time users, we recommend trying ResilientDB with Docker containers. To run ResilientDB with Docker, the following dependencies must be installed:
 * docker
 * docker-compose
